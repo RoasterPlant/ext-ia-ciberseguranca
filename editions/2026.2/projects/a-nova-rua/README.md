@@ -1,4 +1,4 @@
-# Internet: A rua está na palma das mãos
+# Internet: O perigo está na palma das mãos
 
 ## Equipe
 
@@ -286,6 +286,97 @@ No geral, podemos ver que a maioria dos tópicos centrais tratados na apresenta�
    - Será perguntado se houve dificuldades em chegar ao local;
    - Mais registros fotográficos da oficina;
    - Maior coleta de respostas dos formulários permitirá uma melhor avaliação da qualidade da oficina. 
+
+
+### Materiais para Reutilização
+
+| Material | Finalidade e modo de uso | Arquivo ou link | Preparação / dependências |
+| ----- | ----- | ----- | ----- |
+| Slides finais | Slides utilizados para guiar a apresentação, usados integralmente durante a oficina. | [https\://canva.link/iwycn8zk8mhkmpx](https://canva.link/iwycn8zk8mhkmpx)  |projetores para a sua exibição. |
+| Questionário de feedback | Questionários destinados para que os participantes avaliem a execução da oficina e possibilitando críticas e sugestões. | [https\://canva.link/uyr0b3zkvcbqnbq](https://canva.link/uyr0b3zkvcbqnbq)  | impressão de uma folha para cada participante.  |
+| Formulário avaliativo | Formulário para que se possa avaliar se a oficina foi exitosa em explicar conceitos e conceber orientações de cibersegurança. É utilizado como avaliação dos participantes.  | [https\://canva.link/twrul42u9fhh4au](https://canva.link/twrul42u9fhh4au)  | impressão de uma folha para cada participante. |
+| Poster para divulgação | Poster para divulgação da oficina.  | [https\://canva.link/ogll8rtstopbkww](https://canva.link/ogll8rtstopbkww)  | promoção em redes sociais ou em cartazes para atrair participantes. |
+| Roteiro | Guia sobre os assuntos em cada slide e sobre como abordá-los. | https\://github.com/RoasterPlant/ext-ia-ciberseguranca/blob/main/editions/2026.2/projects/a-nova-rua/Roteiro.pdf | dependente dos \<slides finais\>. |
+
+
+## Segunda Aplicação — Registro e Resultados
+
+- **Data ou período:** 13 de novembro, 15 horas.
+- **Local/contexto:** R. Sérgio Buarque de Holanda, 651 \- Cidade Universitária, Campinas \- IMECC \- Unicamp \- Auditório (Térreo).
+- **Público atendido:** 60+.
+- **Número aproximado de participantes:** 21.
+- **Duração efetiva:** 1 hora e 20 minutos.
+
+
+> Descreva brevemente como a segunda aplicação ocorreu, destacando os ajustes efetivamente realizados em relação à primeira, imprevistos e evidências coletadas. Se houver registros da primeira aplicação na E4, preserve-os e complemente-os, sem repetir desnecessariamente todo o texto.
+
+`<Registro da segunda aplicação.>`
+
+### Caracterização dos Participantes
+
+> Caracterize o público **efetivamente atendido**, distinguindo, sempre que possível, pessoas inscritas, presentes e respondentes da avaliação. Informe como esses números foram obtidos. Use apenas características relevantes e disponíveis, de forma **agregada e não identificável**.
+
+| Informação | Primeira aplicação | Segunda aplicação |
+| :---- | :---- | :---- |
+| **Inscritos**| 4 | 30 |
+| **Participantes**| 4 | 21 |
+| **Respostas válidas à avaliação** | 4 | 21 |
+| **Faixa etária**| 60 anos ou mais | 60 anos ou mais |
+| **Contexto do público** Dados coletados no formulário de inscrição | Todos participantes do programa universIDADE | Participantes do programa universIDADE e externos à UNICAMP |
+
+> **Exemplo de interpretação:** “Participaram 24 pessoas da segunda oficina; 18 responderam ao questionário final. Portanto, os percentuais de avaliação se referem a 18 respondentes, não aos 24 presentes.” Evite generalizar conclusões para quem não respondeu.
+
+### Evidências e Resultados da Avaliação
+
+> Retome os **objetivos e indicadores definidos no projeto**. Descreva quais instrumentos foram utilizados (quiz, formulário, observação, produção dos participantes, discussão guiada etc.), em que momento foram aplicados e o que cada um permite observar.
+>
+> Quando houver dados numéricos, informe contagens e denominadores, não apenas percentuais. Quando houver observações ou depoimentos, apresente uma síntese sem identificar participantes. **Satisfação com a atividade e aprendizagem são resultados diferentes**; não trate um como prova automática do outro.
+
+| Objetivo / aspecto avaliado | Instrumento ou evidência | Resultado observado | Limitação da evidência |
+| --- | --- | --- | --- |
+| `<Ex.: reconhecer mensagens suspeitas>` | `<Ex.: 5 situações no quiz final>` | `<Ex.: 14 de 18 acertaram ao menos 4>` | `<Ex.: não houve medida anterior comparável>` |
+| `<Ex.: participação na discussão>` | `<Ex.: registro de observação>` | `<Ex.: participantes justificaram escolhas>` | `<Ex.: observação não padronizada>` |
+
+> **Opcional — comparação antes/depois**, somente quando as medidas forem realmente comparáveis:
+
+| Indicador | Antes da atividade | Depois da atividade | Número de respostas comparáveis |
+| --- | ---: | ---: | ---: |
+| `<Ex.: respostas corretas a uma mesma questão>` | `<n/N ou %>` | `<n/N ou %>` | `<N>` |
+
+> Se houver gráficos, tabelas adicionais ou instrumentos completos, inclua links para arquivos organizados na pasta do projeto. Divulgue apenas **dados agregados ou adequadamente anonimizados**, respeitando consentimentos e eventuais restrições institucionais. Não é obrigatório realizar testes estatísticos.
+
+## Análise Comparativa das Duas Aplicações
+
+> Compare as aplicações com base nos objetivos e indicadores do projeto. Explique **o que mudou, por que mudou e o que os resultados permitem concluir**. Use números, observações, exemplos ou feedback quando disponíveis, indicando limitações e evitando afirmar impacto que não foi medido.
+>
+> Diferencie uma **mudança implementada** de uma **melhoria demonstrada**. Por exemplo, aumentar a fonte dos slides é uma alteração concreta; concluir que a compreensão melhorou exige alguma evidência compatível.
+
+| Aspecto | Primeira aplicação | Mudança realizada | Segunda aplicação | Aprendizado |
+| --- | --- | --- | --- | --- |
+| `<Ex.: clareza das instruções>` | `<Dificuldade observada>` | `<Instruções simplificadas>` | `<Observação ou resultado>` | `<O que é possível concluir>` |
+| `<Ex.: coleta de feedback>` | `<n respostas de N presentes>` | `<Formulário aplicado antes da saída>` | `<n respostas de N presentes>` | `<Interpretação e limites>` |
+
+### Resultados, Limitações e Lições Aprendidas
+
+> Retome os objetivos: quais parecem ter sido alcançados e com que evidências? Quais não puderam ser verificados? Quais limitações permaneceram? Considere, quando relevante, número de participantes, adesão à avaliação, mudanças no perfil do público, problemas técnicos, tempo disponível e ausência de medidas comparáveis.
+>
+> Inclua também aprendizados sobre planejamento, comunicação, trabalho em equipe e relação com o público. Uma atividade pode ter sido bem conduzida mesmo quando seus resultados foram limitados ou inconclusivos: o importante é **interpretar as evidências com rigor**.
+
+`<Síntese crítica dos resultados e aprendizados.>`
+
+## Continuidade e Possibilidades de Evolução
+
+> Se outra equipe retomasse este projeto em uma edição futura, **o que deveria preservar, adaptar ou melhorar?** Indique caminhos realistas para reaplicação, expansão ou continuidade. Evite sugestões vagas como “melhorar a divulgação” sem explicar como isso poderia ser feito.
+>
+> Considere, por exemplo: adaptações para outro público; mudanças na dinâmica; redução de dependências técnicas; melhoria da acessibilidade; novas parcerias; aperfeiçoamento dos instrumentos de avaliação; ampliação do alcance; ou formas de acompanhar efeitos após a oficina.
+
+| Evidência ou dificuldade identificada | Melhora futura sugerida | Prioridade/condição necessária | Como verificar se funcionou |
+| :---- | :---- | :---- | :---- |
+| Muitos participantes pareciam confusos quanto ao andamento da atividade. Muitos acharam que a oficina tinha terminado após a apresentação, e começaram a recolher seus pertences. O mesmo ocorreu após o preenchimento do questionário. | Sugerimos informar o cronograma da atividade aos participantes no momento da inscrição. Recomenda-se também detalhar a programação logo na abertura da oficina. | Prioridade baixa. A única condição é incluir na divulgação um cronograma. Sugerimos não incluir tempo para cada atividade, pois esse é um fator difícil de controlar com o público 60+, devido a alta interação e relatos durante a atividade. | Perguntar no formulário se ficou claro o que aconteceria na oficina |
+| Precisamos mudar da sala 121 do IMECC para o auditório a fim de comportar o número de inscritos | Limitar o número de inscritos na atividade | Prioridade alta. A única condição é ter o controle da quantidade de inscrições realizadas, e se for feito via Google Forms, ficar atento a inscrições duplas (a mesma pessoa preenchendo o Forms duas vezes, muito comum com o público 60+) | A verificação é imediata, caso o número de participantes seja compatível com o esperado |
+| Algumas pessoas se inscreveram, mas não compareceram | Informar que o número de vagas é limitado, e pedir para que preencham apenas se foram participar. Deixar um Email de contato para que os participantes que não puderam se inscrever é interessante, assim como confirmar se os inscritos vão à oficina um dia antes da ocorrência | Prioridade média. A única condição é incluir um aviso no momento da inscrição | A verificação é imediata, caso o número de participantes seja próximo ao número de inscritos |
+
+`<Recomendações adicionais para futuras aplicações ou novas equipes, se necessário.>`
 
 ## Referências
 
