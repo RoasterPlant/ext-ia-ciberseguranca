@@ -246,7 +246,7 @@ No geral, podemos ver que a maioria dos tópicos centrais tratados na apresenta�
 | O evento cumpriu as suas expectativas | 4 | 0 | 0 | 0 | 0 |
 | A duração total do evento foi adequada | 3 | 1 | 0 | 0 | 0 |
 
-3 dos 4 participantes preencheram o campo livre, todos com comentários positivos. Conclui-se pelo feedback que as principais preocupações técnicas sobre a oficina (como tempo de duração)
+3 dos 4 participantes preencheram o campo livre, todos com comentários positivos. Conclui-se pelo feedback que as principais preocupações técnicas sobre a oficina (como tempo de duração) foram cumpridas satisfatoriamente.
 
 #### Limitações
 - A amostra é muito pequena, logo os dados podem não avaliar a oficina precisamente.
@@ -308,13 +308,15 @@ No geral, podemos ver que a maioria dos tópicos centrais tratados na apresenta�
 - **Duração efetiva:** 1 hora e 20 minutos.
 
 
-> Descreva brevemente como a segunda aplicação ocorreu, destacando os ajustes efetivamente realizados em relação à primeira, imprevistos e evidências coletadas. Se houver registros da primeira aplicação na E4, preserve-os e complemente-os, sem repetir desnecessariamente todo o texto.
+Em relação à primeira aplicação, que contou com quatro participantes, a segunda reuniu um público presencial consideravelmente maior. A divulgação com antecedência, incluindo canais associados ao UniversIDADE, um grupo de WhatsApp para os inscritos e um post no Instagram da FEEC, pode ter contribuído para esse alcance, embora não haja dados que permitam identificar a contribuição individual de cada canal.
 
-`<Registro da segunda aplicação.>`
+Entre as melhorias implementadas após a primeira experiência, destacam-se a criação de um grupo de WhatsApp para comunicação com inscritos, o envio de orientações para chegar ao local, incluindo vídeo, a revisão dos slides e formulários e a inclusão de informações sobre o CERT.br. As orientações logísticas funcionaram bem, pois não foram relatadas dificuldades para localizar o auditório. 
+
+A participação do público durante a oficina foi consideravelmente grande. Os participantes fizeram perguntas, compartilharam experiências próprias e de conhecidos e conversaram entre si ao longo da atividade. A interação foi especialmente expressiva durante a discussão das respostas do questionário, etapa em que a equipe explicou por que as alternativas eram corretas ou incorretas e discutiu situações em que uma alternativa poderia ser mais adequada que outra. Nesse momento, surgiram também dúvidas sobre assuntos que não haviam sido abordados diretamente na apresentação, como a segurança de antivírus, o funcionamento e a segurança da nuvem e data centers. Essas questões foram respondidas de forma breve durante a oficina e, posteriormente, receberam explicações mais completas, acompanhadas de links de fontes confiáveis, enviados ao grupo de WhatsApp.
+
+A duração efetiva, de aproximadamente 01h20, superou os 50 minutos inicialmente estimados. O tempo adicional decorreu principalmente da quantidade de interações, incluindo dúvidas, relatos e conversas entre os próprios participantes. Essa experiência indica que o planejamento deve reservar tempo suficiente para a troca com o público e considerar que, em uma turma maior, as interações podem se estender. Também é importante informar previamente a duração aproximada e, no início, explicar claramente todas as etapas da oficina.
 
 ### Caracterização dos Participantes
-
-> Caracterize o público **efetivamente atendido**, distinguindo, sempre que possível, pessoas inscritas, presentes e respondentes da avaliação. Informe como esses números foram obtidos. Use apenas características relevantes e disponíveis, de forma **agregada e não identificável**.
 
 | Informação | Primeira aplicação | Segunda aplicação |
 | :---- | :---- | :---- |
@@ -324,26 +326,57 @@ No geral, podemos ver que a maioria dos tópicos centrais tratados na apresenta�
 | **Faixa etária**| 60 anos ou mais | 60 anos ou mais |
 | **Contexto do público** Dados coletados no formulário de inscrição | Todos participantes do programa universIDADE | Participantes do programa universIDADE e externos à UNICAMP |
 
-> **Exemplo de interpretação:** “Participaram 24 pessoas da segunda oficina; 18 responderam ao questionário final. Portanto, os percentuais de avaliação se referem a 18 respondentes, não aos 24 presentes.” Evite generalizar conclusões para quem não respondeu.
+Todos os participantes responderam os questionários de avaliação de forma válida, logo a análise vale para todos os participantes.
 
 ### Evidências e Resultados da Avaliação
+Na pasta [aplicacao-2](./aplicacao-1/) encontram-se:
+- O registro por foto de todos os formulários preenchidos (sem identificação);
+- A versão utilizada dos slides;
+- Uma tabela com os dados coletados ([respostas.csv](./aplicacao-2/respostas.csv));
+- Os gráficos gerados com os dados coletados ( [aplicacao-2/dados](./aplicacao-2/dados/)).
 
-> Retome os **objetivos e indicadores definidos no projeto**. Descreva quais instrumentos foram utilizados (quiz, formulário, observação, produção dos participantes, discussão guiada etc.), em que momento foram aplicados e o que cada um permite observar.
->
-> Quando houver dados numéricos, informe contagens e denominadores, não apenas percentuais. Quando houver observações ou depoimentos, apresente uma síntese sem identificar participantes. **Satisfação com a atividade e aprendizagem são resultados diferentes**; não trate um como prova automática do outro.
+As instruções para a execução do script [app.py](./aplicacao-2/app.py) se mantém como o que foi descrito para a primeira aplicação.
+
+#### Formulário de Questões
+
+Apresentam-se abaixo os gráficos com a quantidade de respostas para cada questão, as quais serão analisadas com base no [guia-de-questoes.md](./formularios/guia-de-questoes.md). Novamente a soma das respostas pode ser maior que 4 pois alguns participantes assinalaram mais de uma letra por questão.
+
+![Q1](/editions/2026.2/projects/a-nova-rua/aplicacao-2/dados/Q1.png)
+![Q2](/editions/2026.2/projects/a-nova-rua/aplicacao-2/dados/Q2.png)
+![Q3](/editions/2026.2/projects/a-nova-rua/aplicacao-2/dados/Q3.png)
+![Q4](/editions/2026.2/projects/a-nova-rua/aplicacao-2/dados/Q4.png)
+![Acertos](/editions/2026.2/projects/a-nova-rua/aplicacao-2/dados/respostas-corretas-por-questao.png)
+
+Nesse último gráfico, uma resposta foi considerada correta desde que uma das alternativas assinaladas seja a esperada.
+
+
+#### Formulário de Feedback
+
+| Feedback | Concordo totalmente | Concordo| Indiferente| Discordo| Discordo totalmente|
+| --- | --- | --- |--- |--- |--- |
+| Sinto-me mais preparado(a) e desconfiado(a) na internet | 6 | 15 | 0 | 0 | 0 |
+| Aprendi algo de novo | 14 | 7 | 0 | 0 | 0 |
+| O tema deve ser mais discutido com pessoas da minha faixa etária | 18 | 2 | 0 | 1 | 0 |
+| A apresentação foi fácil de entender | 15 | 6 | 0 | 0 | 0 |
+| O evento cumpriu as suas expectativas | 9 | 12 | 0 | 0 | 0 |
+| A duração total do evento foi adequada | 10 | 10 | 0 | 1 | 0 |
+
+14 dos 21 participantes preencheram o campo livre. As respostas em geral sugeriam maior aprofundamento em temas da palestra (sem especificar o tema) ou a inclusão de outras questões como o armazenamento de dados pessoas em data centers. Destaca-se aqui uma sugestão para incluir instruções passo a passo para ativação da verificação em duas etapas do serviço do Google.
+
+#### Análise
 
 | Objetivo / aspecto avaliado | Instrumento ou evidência | Resultado observado | Limitação da evidência |
 | --- | --- | --- | --- |
-| `<Ex.: reconhecer mensagens suspeitas>` | `<Ex.: 5 situações no quiz final>` | `<Ex.: 14 de 18 acertaram ao menos 4>` | `<Ex.: não houve medida anterior comparável>` |
-| `<Ex.: participação na discussão>` | `<Ex.: registro de observação>` | `<Ex.: participantes justificaram escolhas>` | `<Ex.: observação não padronizada>` |
+| Incentivar práticas seguras para compras online | Questão 1| 20 acertos de 21 respostas | não houve medida anterior comparável |
+| Reconhecer sites falsos | Questão 2 | 17 acertos de 21 respostas | não houve medida anterior comparável|
+| Verificar contato falso | Questão 3 | 18 acertos de 21 respostas | não houve medida anterior comparável|
+| Prevenir golpes financeiros | Questão 4 | 20 acertos de 21 respostas| não houve medida anterior comparável |
+| Participação na discussão e campo livre | Duração da oficina e campo livre | Aumento da duração do evento devido a comentários e perguntas dos participantes; 14 das 21 respostas comentaram no campo livre| Observação não padronizada |
+| Percepção de Aprendizado | Feedback (1, 2, 4 e 5) | 21 respostas positivas de 21| Não é possível explicar as nuâncias entre 'Concordo' e 'Totalmente Concordo' ou inferir exatamente o que foi aprendido durante a oficina. |
+| Duração e organização | Registro do tempo, Feedback 6 e observações da execução | A atividade durou cerca de 1h20, acima dos 50 minutos estimados; a interação e as conversas contribuíram para o tempo adicional; 20 respostas positivas de 21. | Não há registro de duração específica de cada etapa. |
+| Alcance da oficina | Inscrições e contagem de presentes | 30 inscritos e 21 presentes. | não foi possível verificar o motivo da ausência. |
 
-> **Opcional — comparação antes/depois**, somente quando as medidas forem realmente comparáveis:
 
-| Indicador | Antes da atividade | Depois da atividade | Número de respostas comparáveis |
-| --- | ---: | ---: | ---: |
-| `<Ex.: respostas corretas a uma mesma questão>` | `<n/N ou %>` | `<n/N ou %>` | `<N>` |
-
-> Se houver gráficos, tabelas adicionais ou instrumentos completos, inclua links para arquivos organizados na pasta do projeto. Divulgue apenas **dados agregados ou adequadamente anonimizados**, respeitando consentimentos e eventuais restrições institucionais. Não é obrigatório realizar testes estatísticos.
 
 ## Análise Comparativa das Duas Aplicações
 
@@ -355,6 +388,14 @@ No geral, podemos ver que a maioria dos tópicos centrais tratados na apresenta�
 | --- | --- | --- | --- | --- |
 | `<Ex.: clareza das instruções>` | `<Dificuldade observada>` | `<Instruções simplificadas>` | `<Observação ou resultado>` | `<O que é possível concluir>` |
 | `<Ex.: coleta de feedback>` | `<n respostas de N presentes>` | `<Formulário aplicado antes da saída>` | `<n respostas de N presentes>` | `<Interpretação e limites>` |
+
+| Aspecto | Primeira aplicação | Mudança realizada | Segunda aplicação | Resultado |
+| :---- | :---- | :---- | :---- | :---- |
+| **Divulgação e alcance** | Conseguimos atingir tão somente 4 pessoas, o que estava abaixo do ideal (até 20 pessoas). | Ampliamos a divulgação para canais além do UniversIdade, adotando grupos de WhatsApp e redes sociais da FEEC. Vale citar que, durante a campanha de divulgação, incentivamos que viessem com amigos. | Conseguimos atingir efetivamente 21 pessoas. | Uma campanha de divulgação mais agressiva aumenta consideravelmente o número de participantes efetivos (inscritos que compareceram), com a qual tivemos um ganho de 17 pessoas. Dos 30 inscritos, 25 souberam da atividade via canal UniversIdade; 1, por meio de redes sociais; 2, por meio de amigos; e 2, por e-mail. Logo, o canal UniversIdade é o meio mais efetivo para alcançar o público 60+. |
+| **Ampliação do formulário de inscrição** | Tínhamos perguntado apenas o nome e se a pessoa tinha interesse em participar da atividade, o que limitou o que pudemos fazer com esses dados. | No novo formulário, passamos a requerer, adicionalmente, o número de celular dos participantes e a autorização de uso de imagem — esta destinada a comprovar a atividade, bem como a entrega dos materiais doados pelo CERT.br. Ademais, questionamos o meio pelo qual ficaram sabendo da atividade e inserimos no formulário o link do grupo de WhatsApp. | O formulário de inscrição ampliado nos forneceu meios para entrar em contato com os participantes, a fim de lembrá-los da atividade (estratégia que tende a aumentar o número de participantes efetivos), bem como enviar comunicados e orientá-los sobre como chegar ao auditório. Também forneceu dados relevantes para futuros projetos de extensão. | Um formulário de inscrição mais completo é ideal e aumenta significativamente as possibilidade. Contudo, por mais que tenhamos pedido autorização de uso de imagem, 2 pessoas negaram. Como não sabemos associar os nomes aos rostos, essas negativas inviabilizam totalmente o uso das fotos que tiramos, restando-nos censurar os rostos de todas as pessoas. Para futuras extensões, seria ideal fornecer uma autorização física de uso de imagem para assinatura no próprio ambiente da oficina e, assim, separar as pessoas favoráveis das contrárias no momento de tirar as fotos. |
+| **Perpetuação da atividade** | Na primeira entrega, não fizemos nada para que a oficina tivesse continuidade em longo prazo. | Criação do grupo de WhatsApp com os participantes. | Agora, com o grupo de WhatsApp, mantemos contato com os participantes para tirar suas dúvidas em longo prazo. | Esta ação permitiu esclarecer, posteriormente, as dúvidas levantadas que não soubemos responder durante a oficina. Além disso, cumprimos o papel social da extensão de promover o intercâmbio científico, informacional e cultural entre a sociedade e a universidade. |
+| **Esclarecimento das respostas do questionário avaliativo** | Na primeira entrega, não explicamos as respostas que considerávamos corretas nos questionários, o que passava uma sensação de incompletude. | Inserir, no fim dos slides, uma seção de discussão com o gabarito. | Ao final da apresentação de slides, fizemos o esclarecimento das respostas corretas. | Esta ação permite o refinamento de conceitos que possam ter ficado mal compreendidos, além de fornecer a oportunidade de aprender com os próprios erros, corrigindo posturas consideradas inseguras. |
+
 
 ### Resultados, Limitações e Lições Aprendidas
 
