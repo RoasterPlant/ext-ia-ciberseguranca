@@ -377,17 +377,7 @@ Nesse último gráfico, uma resposta foi considerada correta desde que uma das a
 | Alcance da oficina | Inscrições e contagem de presentes | 30 inscritos e 21 presentes. | não foi possível verificar o motivo da ausência. |
 
 
-
 ## Análise Comparativa das Duas Aplicações
-
-> Compare as aplicações com base nos objetivos e indicadores do projeto. Explique **o que mudou, por que mudou e o que os resultados permitem concluir**. Use números, observações, exemplos ou feedback quando disponíveis, indicando limitações e evitando afirmar impacto que não foi medido.
->
-> Diferencie uma **mudança implementada** de uma **melhoria demonstrada**. Por exemplo, aumentar a fonte dos slides é uma alteração concreta; concluir que a compreensão melhorou exige alguma evidência compatível.
-
-| Aspecto | Primeira aplicação | Mudança realizada | Segunda aplicação | Aprendizado |
-| --- | --- | --- | --- | --- |
-| `<Ex.: clareza das instruções>` | `<Dificuldade observada>` | `<Instruções simplificadas>` | `<Observação ou resultado>` | `<O que é possível concluir>` |
-| `<Ex.: coleta de feedback>` | `<n respostas de N presentes>` | `<Formulário aplicado antes da saída>` | `<n respostas de N presentes>` | `<Interpretação e limites>` |
 
 | Aspecto | Primeira aplicação | Mudança realizada | Segunda aplicação | Resultado |
 | :---- | :---- | :---- | :---- | :---- |
@@ -399,17 +389,28 @@ Nesse último gráfico, uma resposta foi considerada correta desde que uma das a
 
 ### Resultados, Limitações e Lições Aprendidas
 
-> Retome os objetivos: quais parecem ter sido alcançados e com que evidências? Quais não puderam ser verificados? Quais limitações permaneceram? Considere, quando relevante, número de participantes, adesão à avaliação, mudanças no perfil do público, problemas técnicos, tempo disponível e ausência de medidas comparáveis.
->
-> Inclua também aprendizados sobre planejamento, comunicação, trabalho em equipe e relação com o público. Uma atividade pode ter sido bem conduzida mesmo quando seus resultados foram limitados ou inconclusivos: o importante é **interpretar as evidências com rigor**.
+## **Limitações**
 
-`<Síntese crítica dos resultados e aprendizados.>`
+* Não houve uma avaliação aplicada antes da oficina que permita comparar o conhecimento prévio com o resultado posterior. No entanto, essa foi uma ideia levantada no início do semestre, embora não tenha sido implementada.
+
+* A duração está registrada como aproximadamente 01h20, mas não há tempos detalhados por etapa para identificar precisamente quanto tempo foi dedicado à apresentação, questionário, discussão e outras interações.
+
+## **Lições aprendidas**
+
+* A divulgação por diferentes canais pode ampliar o alcance, mas é útil registrar como cada participante conheceu a atividade para avaliar a efetividade desses meios.
+
+* Orientações de localização e comunicação prévia, incluindo vídeos e grupo de WhatsApp, podem facilitar a participação e devem ser mantidas quando se mostrarem úteis.
+
+* A interação é uma parte central da oficina: perguntas, relatos e conversas entre participantes contribuem para contextualizar o conteúdo e podem revelar temas relevantes que não estavam previstos.
+
+* É importante prever flexibilidade na duração, especialmente para a discussão das respostas e para perguntas que extrapolem os temas apresentados. Questões que não puderem ser respondidas com profundidade no momento podem ser retomadas posteriormente por um canal de comunicação, com fontes confiáveis.
+
+* Materiais complementares, como cartilhas, slides impressos e, quando autorizado, gravações, podem ajudar a ampliar o acesso ao conteúdo para pessoas que não puderam comparecer ou para participantes com necessidades específicas de acessibilidade.
+
+* O interesse em levar cartilhas para familiares sugere que o conteúdo pode circular para além dos participantes presentes; vale considerar esse potencial ao preparar a quantidade de materiais.
 
 ## Continuidade e Possibilidades de Evolução
 
-> Se outra equipe retomasse este projeto em uma edição futura, **o que deveria preservar, adaptar ou melhorar?** Indique caminhos realistas para reaplicação, expansão ou continuidade. Evite sugestões vagas como “melhorar a divulgação” sem explicar como isso poderia ser feito.
->
-> Considere, por exemplo: adaptações para outro público; mudanças na dinâmica; redução de dependências técnicas; melhoria da acessibilidade; novas parcerias; aperfeiçoamento dos instrumentos de avaliação; ampliação do alcance; ou formas de acompanhar efeitos após a oficina.
 
 | Evidência ou dificuldade identificada | Melhora futura sugerida | Prioridade/condição necessária | Como verificar se funcionou |
 | :---- | :---- | :---- | :---- |
@@ -417,7 +418,7 @@ Nesse último gráfico, uma resposta foi considerada correta desde que uma das a
 | Precisamos mudar da sala 121 do IMECC para o auditório a fim de comportar o número de inscritos | Limitar o número de inscritos na atividade | Prioridade alta. A única condição é ter o controle da quantidade de inscrições realizadas, e se for feito via Google Forms, ficar atento a inscrições duplas (a mesma pessoa preenchendo o Forms duas vezes, muito comum com o público 60+) | A verificação é imediata, caso o número de participantes seja compatível com o esperado |
 | Algumas pessoas se inscreveram, mas não compareceram | Informar que o número de vagas é limitado, e pedir para que preencham apenas se foram participar. Deixar um Email de contato para que os participantes que não puderam se inscrever é interessante, assim como confirmar se os inscritos vão à oficina um dia antes da ocorrência | Prioridade média. A única condição é incluir um aviso no momento da inscrição | A verificação é imediata, caso o número de participantes seja próximo ao número de inscritos |
 
-`<Recomendações adicionais para futuras aplicações ou novas equipes, se necessário.>`
+Como sugestão para expandir a oficina, seria interessente trazer mais aspectos práticos como a ativação da verificação em duas etapas já mencionada ou ainda como configurar a conta do gov.br para prevenir a criação de empresas ou contas bancárias com o CPF. Isso traria um caráter mais instrucional à oficina que pode ser valioso aos participantes que apresentam mais dificuldade no uso de tecnologias digitais.
 
 ## Referências
 
